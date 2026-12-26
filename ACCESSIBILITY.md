@@ -20,14 +20,14 @@ other, and playing by ear is not an easier game.
 8. While you wait, hold X. In the right lane it stops every punch. Let go of
    it to walk or punch.
 
-F1 tells you what to do at any time. The rest of this page is about the new
-kinds of game. Their practice is in Options, under Practice for the new kinds
-of game.
+F1 tells you what to do at any time. The rest of this page is about the
+extended games. Their practice is in Options, under Practice, when Game type
+is extended.
 
-## The first ten minutes with the new kinds
+## The first ten minutes with the extended games
 
-1. In Options, choose a new kind of game. In Help, open Learn the sounds. Play
-   the opponent's pulse, and then the windups.
+1. In the main menu, set Game type to extended. In Help, open Learn the
+   sounds. Play the opponent's pulse, and then the windups.
 2. In Options, open the practice, then Moving around. Press Space. Walk until
    you are in reach, and then around. L tells where your opponent is.
 3. Open Scoring, and touch the opponent.

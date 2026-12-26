@@ -9,8 +9,8 @@ Step into reach, punch, and hold up your block. Win more of the ten rounds
 than your opponent, or knock them out. Two people can box each other at one
 keyboard.
 
-Play starts the original. Everything that is different from it is a choice in
-Options, such as newer kinds of game.
+Play starts the original. To play the newer games, set Game type in the main
+menu to extended.
 
 ## Start
 
@@ -98,9 +98,22 @@ keys 1 to 4 tell the score, the places, what both are doing, and the time.
 | F1 | What to do now. Press it again for the full help page. |
 | Escape | Stop the game and open the game menu |
 
-## Options
+## Choose a game
 
-- **Kind of game:** the original, or one of the newer kinds below
+The main menu has these lines, in this order:
+
+1. **Play** starts the chosen game at once.
+2. **Game type** is original or extended. Original is the game of the
+   handheld. Extended has the newer games.
+3. **Extended game** chooses one of the newer games. This line is there only
+   when Game type is extended.
+4. **Options** has the options of that type.
+5. **High scores**, **Settings** and **Help** come last.
+
+The game remembers what you chose, also the next time you start it.
+
+## Options of the original
+
 - **Speed:** regular, half speed, 50 percent faster or super fast
 - **Skill:** amateur or pro
 - **Boxers:** 1 or 2
@@ -116,10 +129,10 @@ are left.
 [RESEARCH.md](RESEARCH.md) says how the original was studied and what is not
 known.
 
-## How to play the new kinds
+## How to play the extended games
 
-Choose one in Options, under Kind of game. Their practice is there too, under
-Practice for the new kinds of game.
+Set Game type to extended, and choose one under Extended game. Their practice
+is in Options, under Practice.
 
 1. Press the Space bar to start a round. Two low notes say get ready, and a
    bell says go.
@@ -131,7 +144,7 @@ Practice for the new kinds of game.
 5. If you go down, wait for a number with a bell. Then press the Space bar
    once.
 
-## Keys of the new kinds
+## Keys of the extended games
 
 | Key | What it does |
 |---|---|
@@ -154,7 +167,7 @@ Practice for the new kinds of game.
 The question keys never change the match, and they work before a round starts
 too.
 
-## Rules of the new kinds
+## Rules of the extended games
 
 - The ring has 7 columns and 7 rows. You always face your opponent. Nobody can
   walk through the other, or out of the ring.
@@ -212,7 +225,7 @@ They follow the same rules as you, pay the same energy, and react only to what
 you can be seen and heard doing. Before they react, they need between 0.25 and
 0.5 seconds, depending on the level. They do not know which keys you press.
 
-## The new kinds of matches
+## The extended games
 
 - **Fight the computer:** the first opponent, standard level.
 - **Easy match:** the same opponent with slower windups.
@@ -295,12 +308,13 @@ line](https://cli.github.com/).
 
 - `classic.py`: the rules of the original, with no sound, picture or keys
 - `handheld.py`: the keys, words and sounds of the original
-- `original.py`: starts the original or a newer kind of game
-- `game.py`: the rules of the new kinds of game
+- `original.py`: starts the original or an extended game
+- `game.py`: the rules of the extended games
 - `duel.py`: the rules that all duels share, and the computer's side
 - `bout.py`: keys, words and use of sounds that all duels share
 - `cues.py` and `arena.py`: sounds and drawing that all duels share
 - `engine.py`: the steady clock under the rules
+- `gamemenu.py`: the main menu, with the games and their options
 - `main.py`: this game's keys, words and use of sounds
 - `shell.py`: menus, speech, settings and the window
 - `sounds.py` and `waves.py`: every sound, made from arithmetic

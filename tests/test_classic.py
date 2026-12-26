@@ -11,7 +11,8 @@ import shell
 from classic import (AMATEUR, ARM, BACK, COUNT, FORWARD, LEFT, LIVE, NUMBER,
                      OVER, PRO, REACH, READY, RIGHT, ROWS, SECONDS, STAGGER,
                      WAIT, Original, Rules)
-from original import KIND, SPEED
+from gamemenu import TYPE
+from original import SPEED
 
 LANDS = 2 * ARM + 0.02                   # from the press until it can land
 
@@ -298,7 +299,7 @@ def fight(app, you=(3, 0), other=(6, 0), **options):
 
 
 def test_play_starts_the_original(app):
-    assert app.chosen[KIND] == main.ORIGINAL and app.indicators
+    assert app.chosen[TYPE] == main.ORIGINAL and app.indicators
     app.actions()["Play"]()
     assert isinstance(app.original, handheld.Handheld)
     assert app.spoken[-1].endswith("Round 1 of 10, level 1. Press Space to "

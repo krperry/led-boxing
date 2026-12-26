@@ -457,15 +457,12 @@ def test_practice_says_how_early_or_late_you_were(app):
 
 def test_every_kind_of_match_starts_and_draws(app):
     app.leave_game()
-    kinds = [*list(main.App.KINDS)[1:], *main.App.PAGES[main.DRILLS]]
-    for kind in kinds:
-        line = "Play" if kind in main.App.KINDS else kind
+    for line in [*main.App.GAMES[main.EXTENDED],
+                 *main.App.PAGES[main.DRILLS]]:
         if line in app.actions():
-            app.chosen[main.KIND] = (kind if line == "Play" else
-                                     main.ORIGINAL)
             app.leave_game()
             app.actions()[line]()
-            assert app.page == "game" and not app.original, kind
+            assert app.page == "game" and not app.original, line
             press(app, pygame.K_SPACE)
             for _ in range(8):
                 run_for(app, 0.4)

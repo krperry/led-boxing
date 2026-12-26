@@ -68,7 +68,7 @@ In the emulator video, a script read every light in every frame.
 - The sounds that tell a blind player what the lights show, and all speech.
   One setting turns them off.
 
-## The new kinds of game
+## The extended games
 
 They are not from any handheld. These are their own ideas:
 
@@ -115,7 +115,7 @@ Read on 25 December 2026:
 
 What they say, and what this game does with it:
 
-| What was found | What the new kinds of game do |
+| What was found | What the extended games do |
 |---|---|
 | Street Fighter 6 beeps to tell how far the opponent is. | The opponent breathes, faster as they get nearer. |
 | Street Fighter 6 can tell whether a landed attack was low, middle or high. | The breath bends up or down to tell where they are. |

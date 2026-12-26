@@ -69,8 +69,8 @@ HELP = [
     "the ring from the other end. High bells are for player 1, and low bells "
     "for player 2. The keys 1 to 4 tell the score, the places, what both are "
     "doing, and the time.",
-    "Options changes the speed, the skill, the boxers and the rounds. Kind "
-    f"of game has the newer matches. {INDICATORS}, in Settings, turns the "
+    "Options changes the speed, the skill, the boxers and the rounds. Game "
+    f"type has the newer matches. {INDICATORS}, in Settings, turns the "
     "added sounds and speech off.",
 ]
 

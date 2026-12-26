@@ -5,8 +5,10 @@ import handheld
 import shell
 from bout import AGAIN, CAREER, TWO, Bout
 from game import COUNT, OUT, Game, Rules
-from original import (DRILLS, KIND, MORE, ORIGINAL, SPEED_OPTION,
-                      OriginalFirst, lessons, newer, or_original)
+from gamemenu import (DRILLS, EXTENDED, HOW_EXTENDED, ORIGINAL,
+                      THE_ORIGINAL, choices)
+from original import (SPEED_OPTION, OriginalFirst, lessons, newer,
+                      or_original)
 from picture import Ring
 from shell import LEARN, ON_OFF, QUIZ
 
@@ -61,27 +63,29 @@ GUIDE = [
     "gives you more time.",
     "Getting up: practice the count, without a match.",
     "Sparring: a whole fight with an easy opponent and no clock.",
-    "The windups in practice are as fast as the Difficulty in the options of "
-    "the new kinds of game. Choose easy first.",
+    "The windups in practice are as fast as the Difficulty in Options. "
+    "Choose easy first.",
 ]
 
 
 class App(OriginalFirst, Bout):
-    NAME, VERSION = "LED Boxing", "1.1.0"
+    NAME, VERSION = "LED Boxing", "1.2.0"
     GAME = Game
     CHANNELS = {**Bout.CHANNELS, "yours": "Player volume",
                 "theirs": "Opponent volume"}
     ALWAYS = (*Bout.ALWAYS, "yours", "theirs")   # what the original beeps
     HANDHELD = handheld.Handheld
-    KINDS = {ORIGINAL: "",
-             "new, fight the computer": "Fight the computer",
-             "new, easy match": "Easy match",
-             "new, challenging match": "Challenging match",
-             "new, career": CAREER,
-             "new, two take turns": TWO,
-             "new, custom match": "Start the custom match"}
+    GAMES = {
+        ORIGINAL: (THE_ORIGINAL,),
+        EXTENDED: ("Fight the computer", "Easy match", "Challenging match",
+                   CAREER, TWO, "Custom match")}
+    GAME_OPTIONS = {
+        ORIGINAL: [*SPEED_OPTION, *handheld.OPTIONS],
+        EXTENDED: ["Difficulty", "Opponent", "Moves", "Rounds",
+                   "Seconds in a round", "Knockdowns", "Tied matches",
+                   DRILLS]}
     OPTIONS = {
-        KIND: (tuple(KINDS), ORIGINAL), **SPEED_OPTION,
+        **choices(GAMES), **SPEED_OPTION,
         **handheld.OPTIONS,
         "Difficulty": (("easy", "standard", "challenging"), "easy"),
         "Opponent": (tuple(style.title for style in Game.STYLES),
@@ -94,21 +98,17 @@ class App(OriginalFirst, Bout):
                          "one more touch"),
         **Bout.VOLUME_OPTIONS}
     PAGES = {
-        "Main menu": ["Play", "Options", "High scores", "Settings", "Help"],
-        "Options": [KIND, *SPEED_OPTION, *handheld.OPTIONS, MORE, DRILLS],
-        MORE: ["Difficulty", "Opponent", "Moves", "Rounds",
-               "Seconds in a round", "Knockdowns", "Tied matches"],
         DRILLS: ["Moving around", "Scoring", "Reading one windup",
                  "Reading mixed windups", "Getting up", "Sparring",
                  "Practice guide"],
         "Settings": ["Pulse of the opponent"],
-        "Help": [LEARN, QUIZ, "How to play", "How to play the new kinds",
+        "Help": [LEARN, QUIZ, "How to play", HOW_EXTENDED,
                  "Full help page", "About"],
         "Game menu": ["Go on with the game", AGAIN, "Settings", "Help",
                       "Leave the game"]}
     AGAIN = (AGAIN,)
     TEXTS = {
-        "How to play": handheld.HELP, "How to play the new kinds": HELP,
+        "How to play": handheld.HELP, HOW_EXTENDED: HELP,
         "Practice guide": GUIDE,
         "About": [f"{NAME}, version {VERSION}. It plays like Coleco's Head "
                   "to Head Electronic Boxing of 1981, made again from its "
