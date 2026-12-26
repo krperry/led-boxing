@@ -3,6 +3,19 @@
 The version is in `main.py` and `pyproject.toml`, and a test checks that they
 match.
 
+## 1.1.0, 25 December 2026
+
+- The game now plays like Coleco's Head to Head Electronic Boxing of 1981: two
+  lanes, a punch and a block, ten rounds, and a referee who counts. The rules
+  and the way the computer boxes come from its patent and its manual. The
+  speeds and beeps were measured in a video.
+- One or two boxers at the same keyboard
+- The sounds and speech for blind players are on. Turn them off in Settings,
+  and only the sounds of the original are left.
+- Options for speed and more. The original's own choices come first.
+- The matches of version 1.0.0 are still here. Choose them in Options, under
+  Kind of game.
+
 ## 1.0.0, 25 December 2026
 
 The first version. The automatic tests pass, but blind players have not tested

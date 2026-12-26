@@ -1,11 +1,16 @@
 # LED Boxing
 
-A boxing game in a small ring of lights, in the style of old LED handhelds.
-Hear your opponent breathe, step into reach, score with quick and power
-touches, and guard just before theirs land. You can play it entirely by ear.
-Sighted players get a ring made of lights. Both play the same game by the same
-rules. It is an abstract arcade game: lights, points and balance, and nobody
-gets hurt.
+Coleco's Head to Head Electronic Boxing of 1981, made again for blind and
+sighted players. You can play it entirely by ear. Sighted players get a ring
+made of lights. Both play the same game by the same rules. It is an abstract
+game of lights and points.
+
+Step into reach, punch, and hold up your block. Win more of the ten rounds
+than your opponent, or knock them out. Two people can box each other at one
+keyboard.
+
+Play starts the original. Everything that is different from it is a choice in
+Options, such as newer kinds of game.
 
 ## Start
 
@@ -22,10 +27,99 @@ and use:
 It speaks through JAWS, NVDA or another running screen reader, and uses
 Windows speech if there is none.
 
-New to the game? Open Practice, then Learn the sounds.
+New to the game? Open Help, then Learn the sounds.
 [ACCESSIBILITY.md](ACCESSIBILITY.md) teaches the whole game by ear.
 
 ## How to play
+
+The ring has 2 lanes and 9 rows. You start in your corner at the bottom, and
+your opponent at the top. Press Space to start a round, and wait for the bell.
+
+Each press of an arrow is one step. Up Arrow goes toward your opponent, and
+Down Arrow goes back. Left and Right Arrow change the lane.
+
+Space punches with your right arm. X blocks with your left arm, as long as you
+hold it. You cannot walk or punch while you block.
+
+You hear your opponent's feet. They come faster the closer you are. The sound
+comes from the left or right if they are in the other lane, and from the
+middle if they are in yours.
+
+Two bells in the feet mean: punch now, it can land! A knock on wood means that
+you are close enough, but a block is in the way. One lower bell means that you
+are close enough, but in the wrong lane. With none of them, step closer.
+
+From the left lane your punch reaches both lanes. From the right lane it
+reaches only the right one. But in the right lane you can block every punch,
+and in the left lane only one from the left.
+
+A rising sound is your opponent's punch. It is very fast, as on the original,
+so hold X before it comes. A punch pushes you back one step even if you block
+it. It also knocks your block down: let go of X, and press it again.
+
+A hit makes a boxer stagger for about a second. You hear a trill while your
+opponent staggers. Step after them with Up Arrow and hit again before it ends!
+
+In the first 3 rounds, three hits in a row knock a boxer down. So do two hits
+in a row, twice, if they have not hit back between. After round 3, two hits in
+a row are enough.
+
+Then the referee counts. The number depends on the points: the farther you are
+ahead, the longer your opponent stays down. At 10 it is a knockout, and the
+match is over.
+
+A hit is 1 point, a hit on a block is half a point, and a knockdown is 3
+points. Hits on a boxer who already staggers bring no points. The one with
+more points wins the round.
+
+The computer boxes at levels 1 to 4 as an amateur and 5 to 8 as a pro. It gets
+better when you win, and easier when you lose a round.
+
+To ask: S for the score, L for where both of you are, P for what both are
+doing, T for the time, and G for everything.
+
+With two boxers, player 1 uses the arrows, Period to punch and Comma to block.
+Player 2 uses W, A, S and D, F to punch and G to block, and sees the ring from
+the other end. High bells are for player 1, and low bells for player 2. The
+keys 1 to 4 tell the score, the places, what both are doing, and the time.
+
+| Key | What it does |
+|---|---|
+| Space bar | Start a round. Then punch. |
+| Up and Down Arrow | One step toward your opponent, or back |
+| Left and Right Arrow | Change the lane |
+| X | Block, as long as you hold it |
+| S | Score |
+| L | Where both of you are, and whether your punch can land |
+| P | What both are doing |
+| T | Time left |
+| G | Everything about the game |
+| Backspace | The last message again |
+| F1 | What to do now. Press it again for the full help page. |
+| Escape | Stop the game and open the game menu |
+
+## Options
+
+- **Kind of game:** the original, or one of the newer kinds below
+- **Speed:** regular, half speed, 50 percent faster or super fast
+- **Skill:** amateur or pro
+- **Boxers:** 1 or 2
+- **Rounds of the original:** 10, 5 or 3
+
+Only games with the original's own choices, which are named first, count for
+its high scores.
+
+The sounds and speech for blind players are on at first. Turn them off in
+Settings, under Sounds for blind players, and only the sounds of the handheld
+are left.
+
+[RESEARCH.md](RESEARCH.md) says how the original was studied and what is not
+known.
+
+## How to play the new kinds
+
+Choose one in Options, under Kind of game. Their practice is there too, under
+Practice for the new kinds of game.
 
 1. Press the Space bar to start a round. Two low notes say get ready, and a
    bell says go.
@@ -37,7 +131,7 @@ New to the game? Open Practice, then Learn the sounds.
 5. If you go down, wait for a number with a bell. Then press the Space bar
    once.
 
-## Keys
+## Keys of the new kinds
 
 | Key | What it does |
 |---|---|
@@ -60,7 +154,7 @@ New to the game? Open Practice, then Learn the sounds.
 The question keys never change the match, and they work before a round starts
 too.
 
-## Rules
+## Rules of the new kinds
 
 - The ring has 7 columns and 7 rows. You always face your opponent. Nobody can
   walk through the other, or out of the ring.
@@ -118,7 +212,7 @@ They follow the same rules as you, pay the same energy, and react only to what
 you can be seen and heard doing. Before they react, they need between 0.25 and
 0.5 seconds, depending on the level. They do not know which keys you press.
 
-## Kinds of matches
+## The new kinds of matches
 
 - **Fight the computer:** the first opponent, standard level.
 - **Easy match:** the same opponent with slower windups.
@@ -199,7 +293,10 @@ line](https://cli.github.com/).
 
 ## Files
 
-- `game.py`: the rules, with no sound, picture or keys
+- `classic.py`: the rules of the original, with no sound, picture or keys
+- `handheld.py`: the keys, words and sounds of the original
+- `original.py`: starts the original or a newer kind of game
+- `game.py`: the rules of the new kinds of game
 - `duel.py`: the rules that all duels share, and the computer's side
 - `bout.py`: keys, words and use of sounds that all duels share
 - `cues.py` and `arena.py`: sounds and drawing that all duels share
@@ -226,6 +323,5 @@ The installer also contains Python, pygame-ce (LGPL), numpy,
 accessible_output2 and other libraries under their own licenses. Their texts
 are in the `licenses` folder where the game is installed.
 
-This is a new game in the style of old LED handhelds. It is not connected with
-Mattel or any other maker, and contains no part of their programs, manuals or
-artwork.
+This is a fan-made game. It is not connected with Coleco, and contains no part
+of its programs, manuals, recordings or artwork.

@@ -4,12 +4,32 @@ You need no sight, no stereo and no fast speech to play. The sounds and the
 picture show the same game at the same moment. Neither tells more than the
 other, and playing by ear is not an easier game.
 
-## The first ten minutes
+## The original game by ear
 
-1. In the main menu, open Practice, then Learn the sounds. Play the opponent's
-   pulse, and then the windups.
-2. Open Moving around. Press Space. Walk until you are in reach, and then
-   around. L tells where your opponent is.
+1. In Help, open Learn the sounds. Play the opponent's feet: alone, with two
+   bells, with one bell, and with a knock.
+2. In Options, set Speed to half speed. Choose Play, press the Space bar, and
+   wait for the bell.
+3. Press Up Arrow until you hear more than feet. Each press is one step.
+4. One bell: you are close enough, but in the wrong lane. Press Left or Right
+   Arrow.
+5. A knock on wood: a block is in the way. Change your lane, or wait.
+6. Two bells: press the Space bar at once.
+7. After a hit your opponent staggers, one step farther away. Press Up Arrow
+   and the Space bar again, quickly. That is how knockdowns are made.
+8. While you wait, hold X. In the right lane it stops every punch. Let go of
+   it to walk or punch.
+
+F1 tells you what to do at any time. The rest of this page is about the new
+kinds of game. Their practice is in Options, under Practice for the new kinds
+of game.
+
+## The first ten minutes with the new kinds
+
+1. In Options, choose a new kind of game. In Help, open Learn the sounds. Play
+   the opponent's pulse, and then the windups.
+2. In Options, open the practice, then Moving around. Press Space. Walk until
+   you are in reach, and then around. L tells where your opponent is.
 3. Open Scoring, and touch the opponent.
 4. Open Reading one windup. It is the same one, again and again. Press X just
    before the sound ends. You hear how early or late you were.
@@ -139,7 +159,7 @@ Backspace says the last message again.
 
 The automatic tests check that sounds match the game, and that a scripted
 player can play using only the sounds. When this was written, no blind person
-had tested version 1.0.0. Nor had it been tried with each screen reader, or by
+had tested version 1.1.0. Nor had it been tried with each screen reader, or by
 a person judging whether the sounds are pleasant and easy to tell apart.
 Please report what you find at [the project's issues
 page](https://github.com/krperry/led-boxing/issues).

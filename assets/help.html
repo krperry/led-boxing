@@ -24,28 +24,69 @@ li { margin: .4rem 0; }
 <ul>
 <li><a href="#start">Start</a></li>
 <li><a href="#how-to-play">How to play</a></li>
-<li><a href="#keys">Keys</a></li>
-<li><a href="#rules">Rules</a></li>
-<li><a href="#kinds-of-matches">Kinds of matches</a></li>
+<li><a href="#options">Options</a></li>
+<li><a href="#how-to-play-the-new-kinds">How to play the new kinds</a></li>
+<li><a href="#keys-of-the-new-kinds">Keys of the new kinds</a></li>
+<li><a href="#rules-of-the-new-kinds">Rules of the new kinds</a></li>
+<li><a href="#the-new-kinds-of-matches">The new kinds of matches</a></li>
 <li><a href="#settings">Settings</a></li>
 <li><a href="#menus">Menus</a></li>
 <li><a href="#by-ear">Playing LED Boxing by ear</a></li>
 </ul>
 </nav>
-<p>A boxing game in a small ring of lights, in the style of old LED handhelds. Hear your opponent breathe, step into reach, score with quick and power touches, and guard just before theirs land. You can play it entirely by ear. Sighted players get a ring made of lights. Both play the same game by the same rules. It is an abstract arcade game: lights, points and balance, and nobody gets hurt.</p>
+<p>Coleco's Head to Head Electronic Boxing of 1981, made again for blind and sighted players. You can play it entirely by ear. Sighted players get a ring made of lights. Both play the same game by the same rules. It is an abstract game of lights and points.</p>
+<p>Step into reach, punch, and hold up your block. Win more of the ten rounds than your opponent, or knock them out. Two people can box each other at one keyboard.</p>
+<p>Play starts the original. Everything that is different from it is a choice in Options, such as newer kinds of game.</p>
 <h2 id="start">Start</h2>
 <p>On Windows, download the installer from the <a href="https://github.com/krperry/led-boxing/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it.</p>
 <p>To run from the source code instead, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
 <pre><code>uv run main.py</code></pre>
 <p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none.</p>
-<p>New to the game? Open Practice, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the whole game by ear.</p>
+<p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the whole game by ear.</p>
 <h2 id="how-to-play">How to play</h2>
+<p>The ring has 2 lanes and 9 rows. You start in your corner at the bottom, and your opponent at the top. Press Space to start a round, and wait for the bell.</p>
+<p>Each press of an arrow is one step. Up Arrow goes toward your opponent, and Down Arrow goes back. Left and Right Arrow change the lane.</p>
+<p>Space punches with your right arm. X blocks with your left arm, as long as you hold it. You cannot walk or punch while you block.</p>
+<p>You hear your opponent's feet. They come faster the closer you are. The sound comes from the left or right if they are in the other lane, and from the middle if they are in yours.</p>
+<p>Two bells in the feet mean: punch now, it can land! A knock on wood means that you are close enough, but a block is in the way. One lower bell means that you are close enough, but in the wrong lane. With none of them, step closer.</p>
+<p>From the left lane your punch reaches both lanes. From the right lane it reaches only the right one. But in the right lane you can block every punch, and in the left lane only one from the left.</p>
+<p>A rising sound is your opponent's punch. It is very fast, as on the original, so hold X before it comes. A punch pushes you back one step even if you block it. It also knocks your block down: let go of X, and press it again.</p>
+<p>A hit makes a boxer stagger for about a second. You hear a trill while your opponent staggers. Step after them with Up Arrow and hit again before it ends!</p>
+<p>In the first 3 rounds, three hits in a row knock a boxer down. So do two hits in a row, twice, if they have not hit back between. After round 3, two hits in a row are enough.</p>
+<p>Then the referee counts. The number depends on the points: the farther you are ahead, the longer your opponent stays down. At 10 it is a knockout, and the match is over.</p>
+<p>A hit is 1 point, a hit on a block is half a point, and a knockdown is 3 points. Hits on a boxer who already staggers bring no points. The one with more points wins the round.</p>
+<p>The computer boxes at levels 1 to 4 as an amateur and 5 to 8 as a pro. It gets better when you win, and easier when you lose a round.</p>
+<p>To ask: S for the score, L for where both of you are, P for what both are doing, T for the time, and G for everything.</p>
+<p>With two boxers, player 1 uses the arrows, Period to punch and Comma to block. Player 2 uses W, A, S and D, F to punch and G to block, and sees the ring from the other end. High bells are for player 1, and low bells for player 2. The keys 1 to 4 tell the score, the places, what both are doing, and the time.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Space bar</th><td>Start a round. Then punch.</td></tr>
+<tr><th scope="row">Up and Down Arrow</th><td>One step toward your opponent, or back</td></tr>
+<tr><th scope="row">Left and Right Arrow</th><td>Change the lane</td></tr>
+<tr><th scope="row">X</th><td>Block, as long as you hold it</td></tr>
+<tr><th scope="row">S</th><td>Score</td></tr>
+<tr><th scope="row">L</th><td>Where both of you are, and whether your punch can land</td></tr>
+<tr><th scope="row">P</th><td>What both are doing</td></tr>
+<tr><th scope="row">T</th><td>Time left</td></tr>
+<tr><th scope="row">G</th><td>Everything about the game</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<h2 id="options">Options</h2>
+<ul><li><strong>Kind of game:</strong> the original, or one of the newer kinds below</li>
+<li><strong>Speed:</strong> regular, half speed, 50 percent faster or super fast</li>
+<li><strong>Skill:</strong> amateur or pro</li>
+<li><strong>Boxers:</strong> 1 or 2</li>
+<li><strong>Rounds of the original:</strong> 10, 5 or 3</li></ul>
+<p>Only games with the original's own choices, which are named first, count for its high scores.</p>
+<p>The sounds and speech for blind players are on at first. Turn them off in Settings, under Sounds for blind players, and only the sounds of the handheld are left.</p>
+<p>RESEARCH.md says how the original was studied and what is not known.</p>
+<h2 id="how-to-play-the-new-kinds">How to play the new kinds</h2>
+<p>Choose one in Options, under Kind of game. Their practice is there too, under Practice for the new kinds of game.</p>
 <ol><li>Press the Space bar to start a round. Two low notes say get ready, and a bell says go.</li>
 <li>Walk with the arrow keys toward the breathing. When it has a double bell in it, you are in reach.</li>
 <li>Press the Space bar for a quick touch, or Z for a power touch.</li>
 <li>When you hear a rising sound, your opponent is about to touch you. Hold X just before it ends.</li>
 <li>If you go down, wait for a number with a bell. Then press the Space bar once.</li></ol>
-<h2 id="keys">Keys</h2>
+<h2 id="keys-of-the-new-kinds">Keys of the new kinds</h2>
 <table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Arrows</th><td>Walk. Hold one to keep going.</td></tr>
 <tr><th scope="row">Space bar</th><td>Start a round. A quick touch: 1 point. Get up during a count.</td></tr>
 <tr><th scope="row">Z</th><td>A power touch: 2 points, slower and more tiring</td></tr>
@@ -62,7 +103,7 @@ li { margin: .4rem 0; }
 <tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
 <tr><th scope="row">Escape</th><td>Stop the match and open the game menu</td></tr></tbody></table>
 <p>The question keys never change the match, and they work before a round starts too.</p>
-<h2 id="rules">Rules</h2>
+<h2 id="rules-of-the-new-kinds">Rules of the new kinds</h2>
 <ul><li>The ring has 7 columns and 7 rows. You always face your opponent. Nobody can walk through the other, or out of the ring.</li>
 <li>Three rounds of 60 seconds. The side with more points wins the round. Two rounds win the match.</li>
 <li>After a tied match, the next one who scores wins.</li>
@@ -92,7 +133,7 @@ li { margin: .4rem 0; }
 <li><strong>Drifter Moss</strong> circles around you and steps away.</li>
 <li><strong>Captain Volt</strong> does a bit of everything.</li></ul>
 <p>They follow the same rules as you, pay the same energy, and react only to what you can be seen and heard doing. Before they react, they need between 0.25 and 0.5 seconds, depending on the level. They do not know which keys you press.</p>
-<h2 id="kinds-of-matches">Kinds of matches</h2>
+<h2 id="the-new-kinds-of-matches">The new kinds of matches</h2>
 <ul><li><strong>Fight the computer:</strong> the first opponent, standard level.</li>
 <li><strong>Easy match:</strong> the same opponent with slower windups.</li>
 <li><strong>Challenging match:</strong> the hardest opponent, with the advanced moves.</li>
@@ -116,9 +157,19 @@ li { margin: .4rem 0; }
 <p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works, but is never needed. Leaving the window stops the game. When you go on, three ticks count you in.</p>
 <h2 id="by-ear">Playing LED Boxing by ear</h2>
 <p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
-<h3 id="the-first-ten-minutes">The first ten minutes</h3>
-<ol><li>In the main menu, open Practice, then Learn the sounds. Play the opponent's pulse, and then the windups.</li>
-<li>Open Moving around. Press Space. Walk until you are in reach, and then around. L tells where your opponent is.</li>
+<h3 id="the-original-game-by-ear">The original game by ear</h3>
+<ol><li>In Help, open Learn the sounds. Play the opponent's feet: alone, with two bells, with one bell, and with a knock.</li>
+<li>In Options, set Speed to half speed. Choose Play, press the Space bar, and wait for the bell.</li>
+<li>Press Up Arrow until you hear more than feet. Each press is one step.</li>
+<li>One bell: you are close enough, but in the wrong lane. Press Left or Right Arrow.</li>
+<li>A knock on wood: a block is in the way. Change your lane, or wait.</li>
+<li>Two bells: press the Space bar at once.</li>
+<li>After a hit your opponent staggers, one step farther away. Press Up Arrow and the Space bar again, quickly. That is how knockdowns are made.</li>
+<li>While you wait, hold X. In the right lane it stops every punch. Let go of it to walk or punch.</li></ol>
+<p>F1 tells you what to do at any time. The rest of this page is about the new kinds of game. Their practice is in Options, under Practice for the new kinds of game.</p>
+<h3 id="the-first-ten-minutes-with-the-new-kinds">The first ten minutes with the new kinds</h3>
+<ol><li>In Options, choose a new kind of game. In Help, open Learn the sounds. Play the opponent's pulse, and then the windups.</li>
+<li>In Options, open the practice, then Moving around. Press Space. Walk until you are in reach, and then around. L tells where your opponent is.</li>
 <li>Open Scoring, and touch the opponent.</li>
 <li>Open Reading one windup. It is the same one, again and again. Press X just before the sound ends. You hear how early or late you were.</li>
 <li>Open Reading mixed windups, and then Sparring.</li></ol>
@@ -196,7 +247,7 @@ li { margin: .4rem 0; }
 <li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
 <li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
 <h3 id="what-has-not-been-tested">What has not been tested</h3>
-<p>The automatic tests check that sounds match the game, and that a scripted player can play using only the sounds. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-boxing/issues">the project's issues page</a>.</p>
+<p>The automatic tests check that sounds match the game, and that a scripted player can play using only the sounds. When this was written, no blind person had tested version 1.1.0. Nor had it been tried with each screen reader, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-boxing/issues">the project's issues page</a>.</p>
 </main>
 </body>
 </html>

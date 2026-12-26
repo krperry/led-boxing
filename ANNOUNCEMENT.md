@@ -1,33 +1,32 @@
-# LED Boxing 1.0: hear it coming, guard, and answer
+# LED Boxing 1.1: the 1981 handheld, by ear
 
-LED Boxing is a new arcade game in the style of old LED handhelds. It is a
-free Windows game.
+Remember Coleco's Head to Head Boxing? You can now play it by ear. LED Boxing
+is a free Windows game.
 
-Your opponent breathes. The breath tells you where they are: left or right,
-higher up or lower down, near or far. A double bell in it says that you are in
-reach. Before every touch you hear a rising sound that ends at the very moment
-it lands. Guard just before that, and answer while they recover.
+You hear your opponent's feet come closer. Two bells mean that your punch can
+land. Hit, step after them, and hit again before they are steady. Then the
+referee counts.
 
-If you go down, there is no need to hammer a key. Listen to the count, and
-press once on the bell.
-
-You can play all of it by ear, in stereo or with one ear. JAWS, NVDA and other
-screen readers speak the score, the places and the menus.
+The rules come from the original patent and manual. RESEARCH says what is
+known and what is a guess.
 
 It has:
 
-- Four opponents, from Steady Quill to Captain Volt, at three levels
-- A career, and matches for two who take turns against the same opponent
-- Practice that repeats a windup, and tells how early or late you were
-- Lessons and a quiz for every sound
+- The rules of the original, and a computer that boxes as its patent describes
+- Amateur and pro, with eight levels
+- Two people at one keyboard
+- Newer matches as a choice, with energy, feints and a career
+- Speech through JAWS, NVDA and other screen readers
+- One setting that turns the added sounds and speech off
+- A picture made of lights for sighted players
 
-It is written in Python and is open source under the MIT License. This is the
-first version. It has been tested by programs, but not yet by blind players,
-so your reports are very welcome.
+It is written in Python and is open source under the MIT License. It has been
+tested by programs, but not yet by blind players, so your reports are very
+welcome.
 
 Get the installer from the [latest
 release](https://github.com/krperry/led-boxing/releases/latest). Read the
 instructions and report problems at
 [github.com/krperry/led-boxing](https://github.com/krperry/led-boxing).
 
-This is a new game and is not connected with Mattel or any other maker.
+This is a fan-made game and is not connected with Coleco.
