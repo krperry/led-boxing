@@ -231,12 +231,28 @@ you can be seen and heard doing. Before they react, they need between 0.25 and
 - **Easy match:** the same opponent with slower windups.
 - **Challenging match:** the hardest opponent, with the advanced moves.
 - **Career:** one opponent after the other, until you lose. It gets harder.
-- **Two players:** both fight the same opponent, one after the other. The
+- **Two players, one after the other:** both fight the same opponent. The
   better result wins.
 - **Custom match:** difficulty, opponent, moves, and more: rounds, their
   length, knockdowns and ties.
 - **Practice:** moving around, scoring, reading one windup, reading mixed
   windups, getting up, and sparring. There are no clocks.
+
+## Options of the extended games
+
+The Custom match and the match for two players use these. Practice uses the
+Difficulty and the Moves. The other matches have settings of their own.
+
+- **Difficulty:** easy; standard; challenging. At first easy.
+- **Opponent:** Steady Quill; Rapid Finch; Drifter Moss; Captain Volt. At
+  first Steady Quill.
+- **Moves:** simple; advanced. At first simple.
+- **Rounds:** 1, 3 or 5. At first 3.
+- **Seconds in a round:** 30, 60 or 90. At first 60.
+- **Knockdowns:** on at first
+- **Tied matches:** one more touch; stay a tie. At first one more touch.
+- **Practice:** Moving around; Scoring; Reading one windup; Reading mixed
+  windups; Getting up; Sparring; Practice guide.
 
 ## Settings
 
