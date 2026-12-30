@@ -254,6 +254,76 @@ Difficulty and the Moves. The other matches have settings of their own.
 - **Practice:** Moving around; Scoring; Reading one windup; Reading mixed
   windups; Getting up; Sparring; Practice guide.
 
+## Game controller
+
+A game controller works as soon as you connect it. You never need one. The
+names are those of an Xbox controller. On a PlayStation controller, A is
+Cross, B is Circle, X is Square and Y is Triangle.
+
+### The original game
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, up and down | One step toward your opponent, or back. |
+| Directional pad or left stick, left and right | Change the lane. |
+| A | Start a round. Then punch. |
+| B or Left trigger | Block, as long as you hold it. |
+| X | Where both of you are, and whether your punch can land. |
+| Y | What both are doing. |
+| Left bumper | Time left. |
+| Right bumper | Score. |
+| Right trigger | Everything about the game. |
+
+### The extended games
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Walk. Hold one to keep going. |
+| A | Start a round. A quick touch: 1 point. Get up during a count. |
+| B | Guard, as long as you hold it, up to 0.8 seconds. |
+| X | A power touch: 2 points, slower and more tiring. |
+| Y | A quick step away, or the way of the arrow you hold. |
+| Left bumper | A feint, with the advanced moves. |
+| Right bumper | Where your opponent is, which of your touches reaches, and where you are. |
+| Left trigger | Energy and balance of both. |
+| Right trigger | Score. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: What both are doing; Time left; Numbers of this match. |
+
+### The original game with two boxers
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | One step for each press. |
+| A | Punch. Before a round: start it. |
+| B | Block, as long as you hold it. |
+| X | Where both are. |
+| Y | What both are doing. |
+| Left bumper | Time left. |
+| Right bumper | Score. |
+| Second controller | The second controller has the same buttons for player 2. |
+
+### In every game
+
+| Control | What it does |
+| --- | --- |
+| Start | Stop the game and open the game menu, or go on. |
+| Back | What to do now. Press it again for the full help page. |
+| Press the left stick | The last message again. |
+
+### In the menus
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Up and down choose a line. Hold it to go on. Left goes back. |
+| A | Choose the line. |
+| B | Go back. |
+| X | The last message again. |
+| Left and right bumper | The first and the last line. |
+| Back | Help. |
+
+The controller vibrates with what happens in the game, if it can. Controller
+vibration, in Settings, turns that on or off for all LED games.
+
 ## Settings
 
 The game remembers your choices and high scores in `%APPDATA%\LED Boxing`.
@@ -333,6 +403,8 @@ line](https://cli.github.com/).
 - `cues.py` and `arena.py`: sounds and drawing that all duels share
 - `engine.py`: the steady clock under the rules
 - `gamemenu.py`: the main menu, with the games and their options
+- `gamepad.py` and `gamepad_keys.py`: game controllers, the same in all LED
+  games
 - `main.py`: this game's keys, words and use of sounds
 - `shell.py`: menus, speech, settings and the window
 - `sounds.py` and `waves.py`: every sound, made from arithmetic
