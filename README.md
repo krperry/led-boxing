@@ -75,8 +75,8 @@ more points wins the round.
 The computer boxes at levels 1 to 4 as an amateur and 5 to 8 as a pro. It gets
 better when you win, and easier when you lose a round.
 
-To ask: S for the score, L for where both of you are, P for what both are
-doing, T for the time, and G for everything.
+To ask: S for the score, D for where both of you are, T for the time, and G
+for everything, also what both are doing.
 
 With two boxers, player 1 uses the arrows, Period to punch and Comma to block.
 Player 2 uses W, A, S and D, F to punch and G to block, and sees the ring from
@@ -90,11 +90,10 @@ keys 1 to 4 tell the score, the places, what both are doing, and the time.
 | Left and Right Arrow | Change the lane |
 | X | Block, as long as you hold it |
 | S | Score |
-| L | Where both of you are, and whether your punch can land |
-| P | What both are doing |
+| D | Where both of you are, and whether your punch can land |
 | T | Time left |
-| G | Everything about the game |
-| Backspace | The last message again |
+| G | Everything about the game, also what both are doing |
+| Backspace, or Grave (`) | The last message again |
 | F1 | What to do now. Press it again for the full help page. |
 | Escape | Stop the game and open the game menu |
 
@@ -155,12 +154,12 @@ is in Options, under Practice.
 | C | A quick step away, or the way of the arrow you hold |
 | V | A feint, with the advanced moves |
 | S | Score |
-| L | Where your opponent is, which of your touches reaches, and where you are |
+| D | Where your opponent is, which of your touches reaches, and where you are |
 | E | Energy and balance of both |
-| P | What both are doing |
+| G | What both are doing |
 | T | Time left |
 | K | Numbers of this match |
-| Backspace | The last message again |
+| Backspace, or Grave (`) | The last message again |
 | F1 | What to do now. Press it again for the full help page. |
 | Escape | Stop the match and open the game menu |
 
@@ -270,10 +269,9 @@ Circle, X is Square and Y is Triangle.
 | A | Start a round. Then punch. |
 | B or Left trigger | Block, as long as you hold it. |
 | X | Where both of you are, and whether your punch can land. |
-| Y | What both are doing. |
+| Y or Right trigger | Everything about the game, also what both are doing. |
 | Left bumper | Time left. |
 | Right bumper | Score. |
-| Right trigger | Everything about the game. |
 
 ### The extended games
 

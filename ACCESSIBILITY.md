@@ -29,7 +29,7 @@ is extended.
 1. In the main menu, set Game type to extended. In Help, open Learn the
    sounds. Play the opponent's pulse, and then the windups.
 2. In Options, open the practice, then Moving around. Press Space. Walk until
-   you are in reach, and then around. L tells where your opponent is.
+   you are in reach, and then around. D tells where your opponent is.
 3. Open Scoring, and touch the opponent.
 4. Open Reading one windup. It is the same one, again and again. Press X just
    before the sound ends. You hear how early or late you were.
@@ -113,7 +113,7 @@ have.
 
 ## Exercises
 
-1. **Point at it.** In Moving around, say where the opponent is, then press L.
+1. **Point at it.** In Moving around, say where the opponent is, then press D.
 2. **Only guard.** In Sparring, do not touch at all. Stop five in a row.
 3. **One answer.** In Sparring, guard, answer once with Space, and step away.
 4. **Without the pulse.** Turn off Pulse of the opponent in Settings, and find
@@ -142,7 +142,7 @@ Settings, then Announcements, has three choices:
 - **Short:** fewer words.
 - **Off:** only what you must act on.
 
-Backspace says the last message again.
+Backspace or Grave, the key above Tab, says the last message again.
 
 ## If something is wrong
 

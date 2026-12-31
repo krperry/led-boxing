@@ -428,10 +428,11 @@ def test_two_boxers_at_one_keyboard(app):
 def test_questions_change_nothing(app):
     game = fight(app)
     before = (game.ticks, [vars(b).copy() for b in game.boxers])
-    for key in (pygame.K_s, pygame.K_l, pygame.K_p, pygame.K_t, pygame.K_g):
+    for key in (pygame.K_s, pygame.K_d, pygame.K_l, pygame.K_p, pygame.K_t,
+                pygame.K_g):
         press(app, key)
         assert app.spoken[-1]
-    press(app, pygame.K_l)
+    press(app, pygame.K_d)
     assert app.spoken[-1].startswith("In reach. Your punch can land.")
     assert (game.ticks, [vars(b) for b in game.boxers]) == before
 
